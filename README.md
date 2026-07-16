@@ -3,6 +3,7 @@
 ## aws vpc
 
 - [Amazon Virtual Private Cloud on AWS Partner Solution Deployment Guide](https://aws-ia.github.io/cfn-ps-aws-vpc/)
+- please check [aws vpc section](./aws-vpc/README.md)
 
 ## references
 
