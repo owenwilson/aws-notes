@@ -1,5 +1,9 @@
 # aws
 
+## aws vpc
+
+- [Amazon Virtual Private Cloud on AWS Partner Solution Deployment Guide](https://aws-ia.github.io/cfn-ps-aws-vpc/)
+
 ## references
 
 - link [certified cloud practitioner](https://aws.amazon.com/es/certification/certified-cloud-practitioner/)
