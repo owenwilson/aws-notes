@@ -5,4 +5,4 @@
 
 ## image reference architecture
 
-![aws vpc architecture](./images/aws-vpc-architecture.png
+![aws vpc architecture](./images/aws-vpc-architecture.png)
