@@ -1,1 +1,5 @@
 *.excalidraw
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
