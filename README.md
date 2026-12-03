@@ -5,6 +5,13 @@
 - [Amazon Virtual Private Cloud on AWS Partner Solution Deployment Guide](https://aws-ia.github.io/cfn-ps-aws-vpc/)
 - please check [aws vpc section](./aws-vpc/README.md)
 
+## aws route 53
+
+- [hashicorp aws route53](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route)
+- [acm certificate with dns validation using terraform ](https://dev.to/aws-builders/create-acm-certificate-with-dns-validation-using-terraform-2adf)
+- check out [aws route53](./aws-route-53/README.md)
+
+
 ## references
 
 - link [certified cloud practitioner](https://aws.amazon.com/es/certification/certified-cloud-practitioner/)
